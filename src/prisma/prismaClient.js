@@ -11,4 +11,6 @@ const adapter = new PrismaPg(pool);
 
 const prisma = new PrismaClient({ adapter });
 
+console.log("Modelos disponíveis:", Object.keys(prisma));
+
 module.exports = prisma;
